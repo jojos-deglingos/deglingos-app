@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JoJo's Next Generation — Ma Collection</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B4A8A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="JoJo's">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<style>
+html,body{margin:0;padding:0;background:#0A1F3D;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#EAF4FF}
+#jnload{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;box-sizing:border-box}
+#jnload img{width:150px;height:150px;border-radius:28px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+#jnload h1{font-size:20px;margin:0}
+#jnload p{margin:0;font-size:14px;color:#A8C4E4}
+.jnspin{width:34px;height:34px;border-radius:50%;border:4px solid #26507F;border-top-color:#3AA7F5;animation:jnsp 0.9s linear infinite}
+@keyframes jnsp{to{transform:rotate(360deg)}}
+#jnlock{min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;user-select:none;-webkit-user-select:none;background:linear-gradient(135deg,#0A1F3D,#0B4A8A)}
+.jncard{background:#fff;color:#0D2A4A;border-radius:20px;padding:28px 22px;max-width:420px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.jncard h1{font-size:21px;margin:8px 0 10px}
+.jncard p{font-size:15px;line-height:1.5;margin:8px 0}
+.jncard a{color:#0B4A8A;font-weight:800}
+.jncopy{font-size:11.5px;color:#5B7A9E;margin-top:16px}
+</style>
+</head>
+<body>
+<div id="jnload"><img src="icons/icon-512.png" alt="JoJo's Next Generation"><h1>JoJo's Next Generation</h1><div class="jnspin"></div><p>Chargement… · Loading… · Indlæser…</p><p style="font-size:11.5px;color:#7A9CC4">© Lou — Visuels et textes JoJo's © FirstGrade ApS</p></div>
+<script>!function(){function e(e,t){for(var o=new Uint8Array(e.length),i=0;i<e.length;i++)o[i]=e[i]^t;return(new TextDecoder).decode(o)}var t=[48,53,48,53,41,119,62,63,61,54,51,52,61,53,41,116,61,51,46,50,47,56,116,51,53],o=[19,88,89,91,80,85,82,91,83,79,17,93,76,76,19,83,90,90,85,95,85,89,80,19],i=[59,63,70,69],n=[23,78,73,24,22,28,78,25,78,73,27,27,78,25,31,31,78,31,29,24,27,28,22,28,29,31,73,30,74,29,31,27,27,30,77,27,75,22,77,22,22,28,30,28,78,78,26,73,29,26,26,27,73,23,27,23,78,24,30,78,76,76,76,31],a=[87,81,83,83,80,80,84,82,83,1,92,85],r=[115,118,115,118,106,70,111,40],c=[52,48,105,45,52],p=[27,10,18,7,4,10,15,69,9,2,5],l=[[[19,96,115,107,92,126,104,71,125,71,109,114,107,90,96,88],[115,98,126,27,88,101,25,110,18,97,67,125,103,68,83,124],42],[[54,4,56,5,28,33,30,59,5,18,59,22,12,16,62,2],[38,35,54,38,39,6,4,38,97,103,0,37,25,45,13,22],85],[[28,18,58,44,19,20,59,74,50,18,61,9,57,74,40,14],[22,50,47,44,42,31,57,16,54,6,49,46,60,42,41,71],126]],s={fr:{t:"🔒 Application protégée",lock:"Cette copie n'est pas autorisée. L'application officielle JoJo's Next Generation est sur https://jojos-deglingos.github.io/deglingos-app/officiel/",err:"Impossible de vérifier cette copie de l'application. Ouvre l'application officielle : https://jojos-deglingos.github.io/deglingos-app/officiel/",off:"Application officielle"},en:{t:"🔒 Protected app",lock:"This copy is not authorised. The official JoJo's Next Generation app is at https://jojos-deglingos.github.io/deglingos-app/officiel/",err:"This copy of the app could not be verified. Open the official app: https://jojos-deglingos.github.io/deglingos-app/officiel/",off:"Official app"},da:{t:"🔒 Beskyttet app",lock:"Denne kopi er ikke autoriseret. Den officielle JoJo's Next Generation-app er på https://jojos-deglingos.github.io/deglingos-app/officiel/",err:"Denne kopi af appen kunne ikke verificeres. Åbn den officielle app: https://jojos-deglingos.github.io/deglingos-app/officiel/",off:"Officiel app"}};function f(i){var n=s[function(){try{var t=localStorage.getItem(e(r,25));if(t){var o=JSON.parse(t);if(o&&("fr"===o.lang||"en"===o.lang||"da"===o.lang))return o.lang}}catch(e){}var i=(navigator.language||"fr").slice(0,2);return"en"===i||"da"===i?i:"fr"}()],a="lock"===i?n.lock:n.err;document.body.innerHTML='<div id="jnlock"><div class="jncard"><h1>'+n.t+"</h1><p>"+a+'</p><p><a href="https://'+e(t,90)+e(o,60)+'">'+n.off+"</a></p><p class=\"jncopy\">© Lou — code de l'application. Visuels et textes JoJo's © FirstGrade ApS. Reproduction, copie et adaptation interdites sans autorisation écrite</p></div></div>";var c=document.getElementById("jnlock");c&&(c.addEventListener("contextmenu",function(e){e.preventDefault()}),c.addEventListener("selectstart",function(e){e.preventDefault()}))}async function d(){try{if(window.top!==window.self)return void f("lock")}catch(e){return void f("lock")}var r=location.hostname,s=location.pathname;if(r===e(t,90)&&0===s.indexOf(e(o,60)))if(window.crypto&&crypto.subtle){try{"serviceWorker"in navigator&&navigator.serviceWorker.register(e(c,71)).then(function(e){e.update()}).catch(function(){})}catch(e){}try{var d=await fetch(e(p,107));if(!d.ok)throw 0;var u=new Uint8Array(await d.arrayBuffer()),g=e(i,113);if(u.length<32||String.fromCharCode(u[0],u[1],u[2],u[3])!==g)throw 0;var h=l.map(function(t){return e(t[0].concat(t[1]),t[2])}).join("")+"pwa"+r+e(o,60),v=await crypto.subtle.digest("SHA-256",(new TextEncoder).encode(h)),w=await crypto.subtle.importKey("raw",v,"AES-GCM",!1,["decrypt"]),y=await crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(4,16)},w,u.slice(16)),k=function(e){for(var t=new Uint8Array(e),o="",i=0;i<t.length;i++)o+=t[i].toString(16).padStart(2,"0");return o}(await crypto.subtle.digest("SHA-256",y));if(k!==e(n,47))throw 0;var j=(new TextDecoder).decode(y);if(j.indexOf('jn-build" content="'+e(a,100)+'"')<0)throw 0;document.open(),document.write(j),document.close()}catch(e){f("err")}}else f("err");else f("lock")}"loading"===document.readyState?document.addEventListener("DOMContentLoaded",d):d()}();</script>
+</body>
+</html>
